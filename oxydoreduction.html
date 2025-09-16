@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prévoir une Réaction d’Oxydoréduction et Protéger les Métaux</title>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #8b00ff);
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(90deg, #ff0000, #ff4500);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+            border-bottom: 4px solid #ffff00;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3.5em;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: #ffff00;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+        header p {
+            font-size: 1.5em;
+            color: #ffffff;
+        }
+        .objectives {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 25px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+        .objectives h2 {
+            color: #00ff00;
+            font-size: 2.2em;
+            border-bottom: 3px solid #00ff00;
+            padding-bottom: 12px;
+            margin-bottom: 25px;
+        }
+        .objectives ul {
+            list-style-type: square;
+            margin-left: 25px;
+            color: #ffffff;
+        }
+        nav {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 191, 255, 0.8);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: #ffff00;
+            font-weight: bold;
+            font-size: 1.3em;
+            padding: 10px 20px;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+        }
+        nav a:hover {
+            background: #ffff00;
+            color: #000000;
+            transform: scale(1.1);
+        }
+        section {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.8);
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+        }
+        h2 {
+            color: #00ff00;
+            font-size: 2.2em;
+            border-bottom: 3px solid #00ff00;
+            padding-bottom: 12px;
+            margin-bottom: 25px;
+        }
+        h3 {
+            color: #ff4500;
+            margin-top: 30px;
+        }
+        p {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+        ul {
+            list-style-type: disc;
+            margin-left: 25px;
+            color: #ffffff;
+        }
+        iframe {
+            display: block;
+            margin: 20px auto;
+            border: 3px solid #ffff00;
+            border-radius: 10px;
+            max-width: 100%;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+        .quiz {
+            background: rgba(0, 191, 255, 0.3);
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #ffff00;
+        }
+        .quiz label {
+            display: block;
+            margin: 10px 0;
+            color: #ffffff;
+        }
+        .quiz button {
+            background: #ff4500;
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        .quiz button:hover {
+            background: #ff6347;
+        }
+        .result {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #ffff00;
+        }
+        .checklist {
+            background: rgba(255, 255, 0, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #ffff00;
+            margin-top: 20px;
+        }
+        .checklist label {
+            display: block;
+            margin: 10px 0;
+            color: #ffffff;
+        }
+        .summary {
+            background: rgba(255, 255, 0, 0.2);
+            padding: 15px;
+            border-left: 5px solid #ffff00;
+            margin-bottom: 20px;
+        }
+        .card {
+            background: rgba(0, 191, 255, 0.4);
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            padding: 15px;
+            color: #ffffff;
+        }
+        .card .head {
+            font-size: 1.4em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #ffff00;
+        }
+        .card .body {
+            font-size: 1.1em;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(90deg, #8b00ff, #ff00ff);
+            color: #ffff00;
+            margin-top: 40px;
+            border-top: 4px solid #ffff00;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Prévoir une Réaction d’Oxydoréduction et Protéger les Métaux</h1>
+        <p>Site éducatif pour élèves de Bac Pro : Maîtriser la corrosion et ses solutions.</p>
+    </header>
+    
+    <div class="objectives">
+        <h2>Objectifs d'Apprentissage</h2>
+        <ul>
+            <li>Classer expérimentalement des couples oxydant/réducteur.</li>
+            <li>Écrire l’équation de réaction modélisant une transformation d’oxydoréduction.</li>
+            <li>Identifier l’oxydant et le réducteur dans une réaction.</li>
+            <li>Prévoir le sens d’évolution spontané d’une réaction.</li>
+            <li>Réaliser et interpréter une transformation liée à la corrosion.</li>
+            <li>Illustrer la passivation d’un métal.</li>
+            <li>Mettre en évidence la protection par anode sacrificielle.</li>
+        </ul>
+    </div>
+    
+    <nav>
+        <a href="#section1">Classer Couples</a>
+        <a href="#section2">Écrire Réactions</a>
+        <a href="#section3">Identifier Oxydant/Réducteur</a>
+        <a href="#section4">Prévoir Évolution</a>
+        <a href="#section5">Corrosion</a>
+        <a href="#section6">Passivation</a>
+        <a href="#section7">Anode Sacrificielle</a>
+    </nav>
+    
+    <section id="section1">
+        <h2>Classer Expérimentalement des Couples Oxydant/Réducteur</h2>
+        <p>Apprenez à classer les couples redox par des mesures de potentiel.</p>
+        <h3>Étapes Expérimentales</h3>
+        <ul>
+            <li>Préparez des solutions (ex. : Fe²⁺/Fe, Cu²⁺/Cu).</li>
+            <li>Mesurez les potentiels avec une pile et un voltmètre.</li>
+            <li>Établissez une série (ex. : Zn²⁺/Zn < Cu²⁺/Cu).</li>
+        </ul>
+        <div class="card">
+            <div class="head">Outil Interactif</div>
+            <div class="body">
+                <p>Voir les étapes dans la vidéo ci-dessous.</p>
+            </div>
+        </div>
+        <p>Vidéo Démonstrative :</p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/Z8Qe8z2T2kM" title="Classement des Couples Redox - Educ'ARTE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        
+        <h3>Récapitulatif</h3>
+        <div class="summary">
+            Le classement des couples oxydant/réducteur repose sur leur potentiel standard (E⁰), une grandeur mesurée en volts qui indique la tendance d’une espèce à se réduire ou à s’oxyder. Ce potentiel est déterminé expérimentalement en utilisant une pile électrochimique, où deux demi-piles (une pour chaque couple) sont connectées via un voltmètre. Par exemple, le couple Cu²⁺/Cu, avec un E⁰ de +0,34 V, est un oxydant plus fort que le couple Zn²⁺/Zn, dont l’E⁰ est de -0,76 V. En comparant ces potentiels, on établit une série électrochimique, où les couples sont ordonnés par ordre croissant de potentiel de réduction. Cette série est cruciale car elle permet de prédire les réactions spontanées : un couple à potentiel élevé peut oxyder un couple à potentiel plus bas. L’expérience consiste à plonger des électrodes (ex. : zinc, cuivre) dans leurs solutions électrolytiques respectives, à connecter les électrodes à un circuit externe, et à mesurer la différence de potentiel. Les résultats sont influencés par la concentration des solutions (selon l’équation de Nernst) et la température, mais les valeurs standard sont mesurées à 25°C et 1 M. Cette classification est fondamentale pour comprendre la corrosion, où des métaux comme le fer sont oxydés par l’oxygène, ou pour concevoir des piles et accumulateurs.
+        </div>
+        
+        <h3>Quiz Interactif</h3>
+        <div class="quiz">
+            <form id="quiz1">
+                <p>1. Quel est l’outil pour mesurer le potentiel ?</p>
+                <label><input type="radio" name="q1" value="a"> Ammètre</label>
+                <label><input type="radio" name="q1" value="b"> Voltmètre</label>
+                <label><input type="radio" name="q1" value="c"> Ohmmètre</label>
+                
+                <p>2. Quel couple a un E⁰ plus élevé ?</p>
+                <label><input type="radio" name="q2" value="a"> Zn²⁺/Zn</label>
+                <label><input type="radio" name="q2" value="b"> Cu²⁺/Cu</label>
+                <label><input type="radio" name="q2" value="c"> Fe²⁺/Fe</label>
+                
+                <p>3. La série électrochimique classe par ?</p>
+                <label><input type="radio" name="q3" value="a"> Masse</label>
+                <label><input type="radio" name="q3" value="b"> Potentiel</label>
+                <label><input type="radio" name="q3" value="c"> Température</label>
+                
+                <button type="button" onclick="checkQuiz1()">Valider</button>
+            </form>
+            <div id="result1" class="result"></div>
+        </div>
+        
+        <div class="checklist">
+            <h3>Auto-Évaluation</h3>
+            <label><input type="checkbox"> Mesurer un potentiel.</label>
+            <label><input type="checkbox"> Classer les couples.</label>
+        </div>
+    </section>
+    
+    <section id="section2">
+        <h2>Écrire l’Équation de Réaction d’Oxydoréduction</h2>
+        <p>Combinez des demi-équations pour former une réaction globale.</p>
+        <h3>Étapes Expérimentales</h3>
+        <ul>
+            <li>Utilisez Zn → Zn²⁺ + 2e⁻ et Cu²⁺ + 2e⁻ → Cu.</li>
+            <li>Équilibrez les électrons.</li>
+            <li>Obtenez : Zn + Cu²⁺ → Zn²⁺ + Cu.</li>
+        </ul>
+        <div class="card">
+            <div class="head">Outil Interactif</div>
+            <div class="body">
+                <p>Voir la méthode dans la vidéo ci-dessous.</p>
+            </div>
+        </div>
+        <p>Vidéo Démonstrative :</p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/3nM0XzO6l6Q" title="Équations d’Oxydoréduction - Khan Academy FR" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        
+        <h3>Récapitulatif</h3>
+        <div class="summary">
+            Une réaction d’oxydoréduction est une transformation chimique où des électrons sont transférés d’une espèce (le réducteur) à une autre (l’oxydant). Pour écrire l’équation globale, on commence par identifier et équilibrer les demi-équations : une pour l’oxydation (ex. : Zn → Zn²⁺ + 2e⁻, où le zinc perd deux électrons) et une pour la réduction (ex. : Cu²⁺ + 2e⁻ → Cu, où le cuivre gagne deux électrons). Ces demi-équations doivent être équilibrées en termes d’atomes et de charges, puis additionnées en ajustant les coefficients pour que le nombre d’électrons transférés soit identique des deux côtés. Par exemple, Zn + Cu²⁺ → Zn²⁺ + Cu est la réaction globale, où le zinc est oxydé et le cuivre réduit. Cette méthode est essentielle pour modéliser des processus comme la corrosion du fer (Fe → Fe²⁺ + 2e⁻, avec O₂ + 4H⁺ + 4e⁻ → 2H₂O comme réduction) ou le fonctionnement des piles électrochimiques. L’équilibre est vérifié en s’assurant que la somme des charges et des atomes reste constante, et des conditions comme le pH ou la présence d’un électrolyte peuvent influencer les réactions. Cette approche permet aussi de calculer l’énergie libérée ou absorbée via le potentiel électrochimique.
+        </div>
+        
+        <h3>Quiz Interactif</h3>
+        <div class="quiz">
+            <form id="quiz2">
+                <p>1. Quelle est la demi-équation d’oxydation ?</p>
+                <label><input type="radio" name="q1" value="a"> Cu²⁺ + 2e⁻ → Cu</label>
+                <label><input type="radio" name="q1" value="b"> Zn → Zn²⁺ + 2e⁻</label>
+                <label><input type="radio" name="q1" value="c"> Cu → Cu²⁺ + 2e⁻</label>
+                
+                <p>2. Que faut-il équilibrer ?</p>
+                <label><input type="radio" name="q2" value="a"> Seuls les atomes</label>
+                <label><input type="radio" name="q2" value="b"> Atomes et charges</label>
+                <label><input type="radio" name="q2" value="c"> Seules les charges</label>
+                
+                <p>3. Réaction globale correcte ?</p>
+                <label><input type="radio" name="q3" value="a"> Zn + Cu → Zn²⁺ + Cu²⁺</label>
+                <label><input type="radio" name="q3" value="b"> Zn + Cu²⁺ → Zn²⁺ + Cu</label>
+                <label><input type="radio" name="q3" value="c"> Zn²⁺ + Cu → Zn + Cu²⁺</label>
+                
+                <button type="button" onclick="checkQuiz2()">Valider</button>
+            </form>
+            <div id="result2" class="result"></div>
+        </div>
+        
+        <div class="checklist">
+            <h3>Auto-Évaluation</h3>
+            <label><input type="checkbox"> Équilibrer des demi-équations.</label>
+            <label><input type="checkbox"> Écrire une réaction globale.</label>
+        </div>
+    </section>
+    
+    <section id="section3">
+        <h2>Identifier l’Oxydant et le Réducteur</h2>
+        <p>Repérez les rôles dans une réaction donnée.</p>
+        <h3>Étapes Expérimentales</h3>
+        <ul>
+            <li>Analysez : Zn + Cu²⁺ → Zn²⁺ + Cu.</li>
+            <li>Cu²⁺ (réduit) est l’oxydant.</li>
+            <li>Zn (oxydé) est le réducteur.</li>
+        </ul>
+        <div class="card">
+            <div class="head">Outil Interactif</div>
+            <div class="body">
+                <p>Voir l’explication dans la vidéo ci-dessous.</p>
+            </div>
+        </div>
+        <p>Vidéo Démonstrative :</p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/9U4V6K7nZQQ" title="Oxydant et Réducteur - Futura Sciences" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        
+        <h3>Récapitulatif</h3>
+        <div class="summary">
+            Dans une réaction d’oxydoréduction, l’oxydant et le réducteur sont identifiés par l’analyse des variations du nombre d’oxydation et du transfert d’électrons. L’oxydant est l’espèce qui gagne des électrons et se réduit, diminuant son nombre d’oxydation (ex. : Cu²⁺ + 2e⁻ → Cu, où le cuivre passe de +2 à 0). Le réducteur, en revanche, perd des électrons et s’oxyde, augmentant son nombre d’oxydation (ex. : Zn → Zn²⁺ + 2e⁻, où le zinc passe de 0 à +2). Dans l’équation globale Zn + Cu²⁺ → Zn²⁺ + Cu, Cu²⁺ est l’oxydant car il est réduit, et Zn est le réducteur car il est oxydé. Cette identification repose sur les demi-réactions et peut être confirmée expérimentalement en observant les changements physiques (ex. : corrosion du zinc, dépôt de cuivre). Ces rôles sont fondamentaux pour comprendre les processus naturels comme la corrosion du fer par l’oxygène (où O₂ est l’oxydant et Fe le réducteur) ou les applications technologiques comme les piles, où l’oxydant et le réducteur sont choisis pour optimiser l’énergie produite. La présence d’un électrolyte facilite ce transfert, et les conditions (pH, concentration) peuvent influencer l’intensité de la réaction.
+        </div>
+        
+        <h3>Quiz Interactif</h3>
+        <div class="quiz">
+            <form id="quiz3">
+                <p>1. Qui gagne des électrons ?</p>
+                <label><input type="radio" name="q1" value="a"> Réducteur</label>
+                <label><input type="radio" name="q1" value="b"> Oxydant</label>
+                <label><input type="radio" name="q1" value="c"> Ni l’un ni l’autre</label>
+                
+                <p>2. Dans Zn + Cu²⁺ → Zn²⁺ + Cu, l’oxydant est ?</p>
+                <label><input type="radio" name="q2" value="a"> Zn</label>
+                <label><input type="radio" name="q2" value="b"> Cu²⁺</label>
+                <label><input type="radio" name="q2" value="c"> Zn²⁺</label>
+                
+                <p>3. Qui augmente son nombre d’oxydation ?</p>
+                <label><input type="radio" name="q3" value="a"> Oxydant</label>
+                <label><input type="radio" name="q3" value="b"> Réducteur</label>
+                <label><input type="radio" name="q3" value="c"> Aucun</label>
+                
+                <button type="button" onclick="checkQuiz3()">Valider</button>
+            </form>
+            <div id="result3" class="result"></div>
+        </div>
+        
+        <div class="checklist">
+            <h3>Auto-Évaluation</h3>
+            <label><input type="checkbox"> Identifier l’oxydant.</label>
+            <label><input type="checkbox"> Identifier le réducteur.</label>
+        </div>
+    </section>
+    
+    <section id="section4">
+        <h2>Prévoir le Sens d’Évolution Spontané</h2>
+        <p>Utilisez la série électrochimique pour prédire les réactions.</p>
+        <h3>Étapes Expérimentales</h3>
+        <ul>
+            <li>Comparez E⁰ (ex. : Cu²⁺/Cu > Zn²⁺/Zn).</li>
+            <li>Si ΔE⁰ > 0, réaction spontanée (Cu²⁺ + Zn → Cu + Zn²⁺).</li>
+        </ul>
+        <div class="card">
+            <div class="head">Outil Interactif</div>
+            <div class="body">
+                <p>Choisissez un oxydant :</p>
+                <select id="oxidant">
+                    <option value="cu2+/cu">Cu²⁺/Cu (+0,34 V)</option>
+                    <option value="fe2+/fe">Fe²⁺/Fe (-0,44 V)</option>
+                    <option value="zn2+/zn">Zn²⁺/Zn (-0,76 V)</option>
+                </select>
+                <p>Choisissez un réducteur :</p>
+                <select id="reductant">
+                    <option value="zn2+/zn">Zn²⁺/Zn (-0,76 V)</option>
+                    <option value="fe2+/fe">Fe²⁺/Fe (-0,44 V)</option>
+                    <option value="cu2+/cu">Cu²⁺/Cu (+0,34 V)</option>
+                </select>
+                <button onclick="predictReaction()">Prédire</button>
+                <p id="predictionResult"></p>
+            </div>
+        </div>
+        <p>Vidéo Démonstrative :</p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/X7S5Q0jQw7g" title="Prévision des Réactions - EducNat" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        
+        <h3>Récapitulatif</h3>
+        <div class="summary">
+            La prédiction du sens d’évolution spontané d’une réaction d’oxydoréduction repose sur la différence de potentiel électrochimique (ΔE⁰) entre l’oxydant et le réducteur, déduite de la série électrochimique. Une réaction est spontanée si ΔE⁰ > 0, c’est-à-dire lorsque le potentiel de réduction de l’oxydant est supérieur à celui du réducteur. Par exemple, pour Cu²⁺ (E⁰ = +0,34 V) et Zn (E⁰ = -0,76 V), ΔE⁰ = 0,34 - (-0,76) = 1,10 V, indiquant une réaction spontanée : Cu²⁺ + Zn → Cu + Zn²⁺. Cette spontanéité est liée à la diminution de l’énergie libre (ΔG = -nFE⁰, où n est le nombre d’électrons, F la constante de Faraday, et E⁰ le potentiel). Expérimentalement, on peut vérifier cela en observant si une réaction se produit naturellement (ex. : dépôt de cuivre sur zinc). La série électrochimique, établie à partir de potentiels standards (mesurés à 25°C et 1 M), permet aussi de prédire la corrosion, comme l’oxydation du fer (Fe, E⁰ = -0,44 V) par l’oxygène (O₂/H₂O, E⁰ = +1,23 V), où ΔE⁰ = 1,67 V favorise la rouille. Les conditions (pH, concentration) peuvent modifier ces potentiels via l’équation de Nernst, mais la tendance générale reste valable pour les applications industrielles, comme la conception de batteries ou la protection des métaux.
+        </div>
+        
+        <h3>Quiz Interactif</h3>
+        <div class="quiz">
+            <form id="quiz4">
+                <p>1. Une réaction est spontanée si ?</p>
+                <label><input type="radio" name="q1" value="a"> ΔE⁰ < 0</label>
+                <label><input type="radio" name="q1" value="b"> ΔE⁰ > 0</label>
+                <label><input type="radio" name="q1" value="c"> ΔE⁰ = 0</label>
+                
+                <p>2. Quel est ΔE⁰ pour Cu²⁺ + Zn ?</p>
+                <label><input type="radio" name="q2" value="a"> -1,10 V</label>
+                <label><input type="radio" name="q2" value="b"> 1,10 V</label>
+                <label><input type="radio" name="q2" value="c"> 0 V</label>
+                
+                <p>3. Qui influence ΔE⁰ ?</p>
+                <label><input type="radio" name="q3" value="a"> pH</label>
+                <label><input type="radio" name="q3" value="b"> Couleur</label>
+                <label><input type="radio" name="q3" value="c"> Poids</label>
+                
+                <button type="button" onclick="checkQuiz4()">Valider</button>
+            </form>
+            <div id="result4" class="result"></div>
+        </div>
+        
+        <div class="checklist">
+            <h3>Auto-Évaluation</h3>
+            <label><input type="checkbox"> Calculer ΔE⁰.</label>
+            <label><input type="checkbox"> Prédire une réaction.</label>
+        </div>
+    </section>
+    
+    <section id="section5">
+        <h2>Corrosion et Interprétation</h2>
+        <p>Étudiez la corrosion d’un métal par une expérience.</p>
+        <h3>Étapes Expérimentales</h3>
+        <ul>
+            <li>Plongez un clou de fer dans l’eau salée.</li>
+            <li>Observez la rouille (Fe → Fe²⁺ + 2e⁻).</li>
+            <li>Interprétez avec O₂ + 4H⁺ + 4e⁻ → 2H₂O.</li>
+        </ul>
+        <div class="card">
+            <div class="head">Outil Interactif</div>
+            <div class="body">
+                <p>Voir la démonstration dans la vidéo ci-dessous.</p>
+            </div>
+        </div>
+        <p>Vidéo Démonstrative :</p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/5ZcS4o2Q2k0" title="Corrosion du Fer - Sciences et Avenir" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        
+        <h3>Récapitulatif</h3>
+        <div class="summary">
+            La corrosion est un processus électrochimique naturel où un métal, comme le fer, s’oxyde spontanément en présence d’oxygène, d’eau et souvent d’un électrolyte (ex. : sel). Cette réaction commence par l’oxydation de l’anode : Fe → Fe²⁺ + 2e⁻, où le fer perd des électrons. À la cathode, l’oxygène est réduit : O₂ + 4H⁺ + 4e⁻ → 2H₂O, en milieu acide, ou O₂ + 2H₂O + 4e⁻ → 4OH⁻ en milieu neutre ou basique. Ces demi-réactions combinées forment la rouille (Fe₂O₃·nH₂O) après oxydation supplémentaire de Fe²⁺ en Fe³⁺. Expérimentalement, plonger un clou de fer dans de l’eau salée accélère ce processus en augmentant la conductivité, et la rouille apparaît sous forme de taches rouges ou brunes en quelques jours. La corrosion est influencée par des facteurs comme l’humidité, la température et la présence d’impuretés (ex. : sel de mer), créant des cellules galvaniques sur la surface du métal. Elle cause des pertes économiques importantes (ponts, pipelines) et nécessite des protections. La réaction globale (2Fe + O₂ + 2H₂O → 2FeOOH) est spontanée (ΔE⁰ ≈ 1,67 V), expliquant sa prévalence dans les environnements humides.
+        </div>
+        
+        <h3>Quiz Interactif</h3>
+        <div class="quiz">
+            <form id="quiz5">
+                <p>1. Quelle est la réaction à l’anode ?</p>
+                <label><input type="radio" name="q1" value="a"> O₂ + 4e⁻ → 2H₂O</label>
+                <label><input type="radio" name="q1" value="b"> Fe → Fe²⁺ + 2e⁻</label>
+                <label><input type="radio" name="q1" value="c"> Fe²⁺ → Fe³⁺</label>
+                
+                <p>2. Quel est le produit de la rouille ?</p>
+                <label><input type="radio" name="q2" value="a"> FeO</label>
+                <label><input type="radio" name="q2" value="b"> Fe₂O₃·nH₂O</label>
+                <label><input type="radio" name="q2" value="c"> FeH₂</label>
+                
+                <p>3. Qui accélère la corrosion ?</p>
+                <label><input type="radio" name="q3" value="a"> Eau salée</label>
+                <label><input type="radio" name="q3" value="b"> Air sec</label>
+                <label><input type="radio" name="q3" value="c"> Chaleur seule</label>
+                
+                <button type="button" onclick="checkQuiz5()">Valider</button>
+            </form>
+            <div id="result5" class="result"></div>
+        </div>
+        
+        <div class="checklist">
+            <h3>Auto-Évaluation</h3>
+            <label><input type="checkbox"> Observer la rouille.</label>
+            <label><input type="checkbox"> Interpréter la réaction.</label>
+        </div>
+    </section>
+    
+    <section id="section6">
+        <h2>Illustrer la Passivation d’un Métal</h2>
+        <p>Découvrez la passivation par une couche protectrice.</p>
+        <h3>Étapes Expérimentales</h3>
+        <ul>
+            <li>Trempez de l’aluminium dans de l’acide nitrique.</li>
+            <li>Formez Al₂O₃ et testez sa résistance.</li>
+        </ul>
+        <div class="card">
+            <div class="head">Outil Interactif</div>
+            <div class="body">
+                <p>Voir la démonstration dans la vidéo ci-dessous.</p>
+            </div>
+        </div>
+        <p>Vidéo Démonstrative :</p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/7K3jP9vK9s4" title="Passivation des Métaux - Le Monde" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        
+        <h3>Récapitulatif</h3>
+        <div class="summary">
+            La passivation est un processus où un métal forme une couche d’oxyde protectrice qui inhibe la corrosion en isolant sa surface de l’environnement. Pour l’aluminium, cette couche (Al₂O₃) se forme naturellement à l’air ou peut être accélérée expérimentalement en le plongeant dans un acide dilué comme l’acide nitrique (HNO₃), qui réagit avec l’aluminium pour produire cette barrière d’oxyde : 2Al + 3H₂O → Al₂O₃ + 3H₂. Cette couche, très fine (quelques nanomètres), est stable et imperméable, empêchant l’oxydation supplémentaire même en présence d’eau ou d’oxygène. Chez l’acier inoxydable, c’est une couche de Cr₂O₃ qui joue ce rôle, formée par l’alliage avec du chrome. Expérimentalement, après passivation, le métal résiste à des tests d’exposition à des solutions corrosives (ex. : eau salée), contrairement à un métal non traité. Ce mécanisme est largement utilisé dans l’industrie (aéronautique, construction) pour prolonger la durée de vie des matériaux, bien que la couche puisse être endommagée par des chocs ou des environnements très acides, nécessitant des traitements supplémentaires comme l’anodisation.
+        </div>
+        
+        <h3>Quiz Interactif</h3>
+        <div class="quiz">
+            <form id="quiz6">
+                <p>1. Quelle couche protège l’aluminium ?</p>
+                <label><input type="radio" name="q1" value="a"> Fe₂O₃</label>
+                <label><input type="radio" name="q1" value="b"> Al₂O₃</label>
+                <label><input type="radio" name="q1" value="c"> CuO</label>
+                
+                <p>2. La passivation est formée par ?</p>
+                <label><input type="radio" name="q2" value="a"> Réduction</label>
+                <label><input type="radio" name="q2" value="b"> Oxydation</label>
+                <label><input type="radio" name="q2" value="c"> Fusion</label>
+                
+                <p>3. Où est utilisée la passivation ?</p>
+                <label><input type="radio" name="q3" value="a"> Aéronautique</label>
+                <label><input type="radio" name="q3" value="b"> Textile</label>
+                <label><input type="radio" name="q3" value="c"> Alimentation</label>
+                
+                <button type="button" onclick="checkQuiz6()">Valider</button>
+            </form>
+            <div id="result6" class="result"></div        </div>
+        
+        <div class="checklist">
+            <h3>Auto-Évaluation</h3>
+            <label><input type="checkbox"> Former une couche d’oxyde.</label>
+            <label><input type="checkbox"> Tester la résistance.</label>
+        </div>
+    </section>
+    
+    <section id="section7">
+        <h2>Protection par Anode Sacrificielle</h2>
+        <p>Testez la protection d’un métal avec une anode.</p>
+        <h3>Étapes Expérimentales</h3>
+        <ul>
+            <li>Liez un clou de fer à du zinc dans l’eau salée.</li>
+            <li>Observez la corrosion du zinc.</li>
+        </ul>
+        <div class="card">
+            <div class="head">Outil Interactif</div>
+            <div class="body">
+                <p>Voir la démonstration dans la vidéo ci-dessous.</p>
+            </div>
+        </div>
+        <p>Vidéo Démonstrative :</p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/9Q2Q3pP5k8M" title="Protection Cathodique - Techniques-Ingénieur" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        
+        <h3>Récapitulatif</h3>
+        <div class="summary">
+            La protection par anode sacrificielle est une méthode cathodique qui protège un métal (ex. : fer) en utilisant un métal plus réducteur (ex. : zinc, E⁰ = -0,76 V) comme anode sacrificielle. Dans un environnement électrolytique comme l’eau salée, une cellule galvanique se forme : le zinc, ayant un potentiel plus négatif, s’oxyde préférentiellement (Zn → Zn²⁺ + 2e⁻), libérant des électrons qui protègent le fer en le maintenant comme cathode (où aucune oxydation ne se produit). Expérimentalement, on connecte un clou de fer à une plaque de zinc avec un fil conducteur et les plonge dans une solution saline ; après quelques heures, le zinc montre des signes de corrosion (dissolution), tandis que le fer reste intact. Cette technique exploite la série électrochimique : un métal moins noble (zinc, magnésium) sacrifie sa structure pour préserver un métal plus noble (fer, acier). Elle est couramment utilisée pour protéger les coques de bateaux, les pipelines ou les réservoirs, où des anodes de zinc ou de magnésium sont fixées. L’efficacité dépend de la surface de l’anode et de la conductivité de l’environnement ; une anode usée doit être remplacée régulièrement pour maintenir la protection.
+        </div>
+        
+        <h3>Quiz Interactif</h3>
+        <div class="quiz">
+            <form id="quiz7">
+                <p>1. Quel métal protège le fer ?</p>
+                <label><input type="radio" name="q1" value="a"> Cuivre</label>
+                <label><input type="radio" name="q1" value="b"> Zinc</label>
+                <label><input type="radio" name="q1" value="c"> Or</label>
+                
+                <p>2. Où se produit l’oxydation ?</p>
+                <label><input type="radio" name="q2" value="a"> Anode</label>
+                <label><input type="radio" name="q2" value="b"> Cathode</label>
+                <label><input type="radio" name="q2" value="c"> Ni l’un ni l’autre</label>
+                
+                <p>3. Quel est l’usage principal ?</p>
+                <label><input type="radio" name="q3" value="a"> Bateaux</label>
+                <label><input type="radio" name="q3" value="b"> Vêtements</label>
+                <label><input type="radio" name="q3" value="c"> Jouets</label>
+                
+                <button type="button" onclick="checkQuiz7()">Valider</button>
+            </form>
+            <div id="result7" class="result"></div>
+        </div>
+        
+        <div class="checklist">
+            <h3>Auto-Évaluation</h3>
+            <label><input type="checkbox"> Connecter une anode.</label>
+            <label><input type="checkbox"> Observer la protection.</label>
+        </div>
+    </section>
+    
+    <footer>
+        <p>Site créé pour les élèves de Bac Pro. Conforme au programme 2025. Sources : YouTube éducatif.</p>
+    </footer>
+
+    <script>
+        function predictReaction() {
+            const oxidant = document.getElementById('oxidant').value;
+            const reductant = document.getElementById('reductant').value;
+            const potentials = { 'cu2+/cu': 0.34, 'fe2+/fe': -0.44, 'zn2+/zn': -0.76 };
+            const deltaE = potentials[oxidant.split('/')[0]] - potentials[reductant.split('/')[1]];
+            const result = document.getElementById('predictionResult');
+            if (deltaE > 0) {
+                result.textContent = `Spontané : ΔE = ${deltaE.toFixed(2)} V`;
+            } else {
+                result.textContent = `Non spontané : ΔE = ${deltaE.toFixed(2)} V`;
+            }
+        }
+
+        function checkQuiz1() {
+            const answers = {
+                q1: 'b',
+                q2: 'b',
+                q3: 'b'
+            };
+            let score = 0;
+            const form = document.getElementById('quiz1').elements;
+            for (let i = 0; i < form.length - 1; i++) {
+                if (form[i].checked && form[i].value === answers[form[i].name]) score++;
+            }
+            document.getElementById('result1').textContent = `Score : ${score}/3`;
+        }
+
+        function checkQuiz2() {
+            const answers = {
+                q1: 'b',
+                q2: 'b',
+                q3: 'b'
+            };
+            let score = 0;
+            const form = document.getElementById('quiz2').elements;
+            for (let i = 0; i < form.length - 1; i++) {
+                if (form[i].checked && form[i].value === answers[form[i].name]) score++;
+            }
+            document.getElementById('result2').textContent = `Score : ${score}/3`;
+        }
+
+        function checkQuiz3() {
+            const answers = {
+                q1: 'b',
+                q2: 'b',
+                q3: 'b'
+            };
+            let score = 0;
+            const form = document.getElementById('quiz3').elements;
+            for (let i = 0; i < form.length - 1; i++) {
+                if (form[i].checked && form[i].value === answers[form[i].name]) score++;
+            }
+            document.getElementById('result3').textContent = `Score : ${score}/3`;
+        }
+
+        function checkQuiz4() {
+            const answers = {
+                q1: 'b',
+                q2: 'b',
+                q3: 'a'
+            };
+            let score = 0;
+            const form = document.getElementById('quiz4').elements;
+            for (let i = 0; i < form.length - 1; i++) {
+                if (form[i].checked && form[i].value === answers[form[i].name]) score++;
+            }
+            document.getElementById('result4').textContent = `Score : ${score}/3`;
+        }
+
+        function checkQuiz5() {
+            const answers = {
+                q1: 'b',
+                q2: 'b',
+                q3: 'a'
+            };
+            let score = 0;
+            const form = document.getElementById('quiz5').elements;
+            for (let i = 0; i < form.length - 1; i++) {
+                if (form[i].checked && form[i].value === answers[form[i].name]) score++;
+            }
+            document.getElementById('result5').textContent = `Score : ${score}/3`;
+        }
+
+        function checkQuiz6() {
+            const answers = {
+                q1: 'b',
+                q2: 'b',
+                q3: 'a'
+            };
+            let score = 0;
+            const form = document.getElementById('quiz6').elements;
+            for (let i = 0; i < form.length - 1; i++) {
+                if (form[i].checked && form[i].value === answers[form[i].name]) score++;
+            }
+            document.getElementById('result6').textContent = `Score : ${score}/3`;
+        }
+
+        function checkQuiz7() {
+            const answers = {
+                q1: 'b',
+                q2: 'a',
+                q3: 'a'
+            };
+            let score = 0;
+            const form = document.getElementById('quiz7').elements;
+            for (let i = 0; i < form.length - 1; i++) {
+                if (form[i].checked && form[i].value === answers[form[i].name]) score++;
+            }
+            document.getElementById('result7').textContent = `Score : ${score}/3`;
+        }
+    </script>
+</body>
+</html>
